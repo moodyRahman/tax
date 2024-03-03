@@ -17,58 +17,21 @@ const Header = ({ handleOpen, headerStyle }) => {
                 <div className="container">
                     <div className="main-header">
                         <div className="header-left">
-                            <div className="header-logo">
+                            {/* <div className="header-logo">
                                 <Link href="/" legacyBehavior>
                                     <a className="d-flex">
                                         {headerStyle ? <img alt="Agon" src="/assets/imgs/template/logo-white.svg" /> : <img alt="Agon" src="/assets/imgs/template/logo.svg" />}
                                     </a>
                                 </Link>
-                            </div>
+                            </div> */}
                             <div className="header-nav">
                                 <nav className="nav-main-menu d-none d-xl-block">
                                     <ul className="main-menu">
-                                        <li className="has-children">
+                                        <li>
                                             <Link href="#" legacyBehavior><a className="active">Home</a></Link>
-                                            <ul className="sub-menu two-col">
-                                                <li>
-                                                    <Link href="/" legacyBehavior><a><i className="fi fi-rr-home" />Homepage - 1</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-2" legacyBehavior><a><i className="fi fi-rr-home" />Homepage - 2</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-3" legacyBehavior><a><i className="fi fi-rr-home" />Homepage - 3</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-4" legacyBehavior><a><i className="fi fi-rr-home" />Homepage - 4</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-5" legacyBehavior><a><i className="fi fi-rr-home" />Homepage - 5</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-6" legacyBehavior><a><i className="fi fi-rr-home" />Homepage - 6</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-7" legacyBehavior><a><i className="fi fi-rr-home" />Homepage - 7</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-8" legacyBehavior><a><i className="fi fi-rr-home" />Homepage - 8</a></Link>
-                                                </li>
-                                            </ul>
                                         </li>
-                                        <li className="has-children">
+                                        <li>
                                             <Link href="#" legacyBehavior><a>About</a></Link>
-                                            <ul className="sub-menu">
-                                                <li>
-                                                    <Link href="/page-about-1" legacyBehavior><a><i className="fi fi-rr-star" />About Us - 1</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/page-about-2" legacyBehavior><a><i className="fi fi-rr-star" />About Us - 2</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/page-about-3" legacyBehavior><a><i className="fi fi-rr-star" />About Us - 3</a></Link>
-                                                </li>
-                                            </ul>
                                         </li>
                                         <li className="has-children">
                                             <Link href="#" legacyBehavior><a>Company</a></Link>

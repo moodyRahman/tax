@@ -8,12 +8,11 @@ const Footer = () => {
             <footer className="footer mt-50">
                 <div className="container">
                     <div className="footer-top">
-                        <div className="row">
+                        {/* <div className="row">
                             <div className="col-md-4 col-sm-6 text-center text-md-start">
                                 <Link href="/" legacyBehavior>
                                     <a>
-                                        {/* <img alt="Agon" src="/assets/imgs/template/logo.svg" /> */}
-                                        <Image src="/assets/imgs/template/logo.svg" alt="Agon" width={162} height={42}/>
+                                        <Image src="/assets/imgs/template/logo.svg" alt="Agon" width={162} height={42} />
                                     </a>
                                 </Link>
                             </div>
@@ -23,7 +22,7 @@ const Footer = () => {
                                     <a className="btn btn-square">Create an Account</a>
                                 </Link>
                             </div>
-                        </div>
+                        </div> */}
                     </div>
                     <div className="row">
                         <div className="col-lg-3 width-20 mb-30">

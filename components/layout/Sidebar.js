@@ -26,22 +26,14 @@ const Sidebar = ({ openClass }) => {
         <>
             <div className={`mobile-header-active mobile-header-wrapper-style perfect-scrollbar ${openClass}`}>
                 <PerfectScrollbar className="mobile-header-wrapper-inner">
-                    <div className="mobile-header-top">
+                    {/* <div className="mobile-header-top">
                         <div className="user-account">
                             <img src="/assets/imgs/template/ava_1.png" alt="Agon" />
-                            <div className="content">
-                                <h6 className="user-name">
-                                    Hi <span className="text-brand">Steven !</span>
-                                </h6>
-                                <p className="font-xs text-muted">
-                                    You have 5 new messages
-                                </p>
-                            </div>
                         </div>
-                    </div>
+                    </div> */}
                     <div className="mobile-header-content-area">
                         <div className="perfect-scroll">
-                            <div className="mobile-menu-wrap mobile-header-border">
+                            {/* <div className="mobile-menu-wrap mobile-header-border">
                                 <nav>
                                     <ul className="mobile-menu font-heading">
                                         <li className={isActive.key == 1 ? "has-children active" : "has-children"}>
@@ -49,28 +41,10 @@ const Sidebar = ({ openClass }) => {
                                             <Link href="/" legacyBehavior><a className="active">Home</a></Link>
                                             <ul className={isActive.key == 1 ? "sub-menu d-block" : "sub-menu d-none"}>
                                                 <li>
-                                                    <Link href="/" legacyBehavior><a>Homepage - 1</a></Link>
+                                                    <Link href="/" legacyBehavior><a>Home</a></Link>
                                                 </li>
                                                 <li>
-                                                    <Link href="/index-2" legacyBehavior><a>Homepage - 2</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-3" legacyBehavior><a>Homepage - 3</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-4" legacyBehavior><a>Homepage - 4</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-5" legacyBehavior><a>Homepage - 5</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-6" legacyBehavior><a>Homepage - 6</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-7" legacyBehavior><a>Homepage - 7</a></Link>
-                                                </li>
-                                                <li>
-                                                    <Link href="/index-8" legacyBehavior><a>Homepage - 8</a></Link>
+                                                    <Link href="/index-2" legacyBehavior><a>Make An Appointment</a></Link>
                                                 </li>
                                             </ul>
                                         </li>
@@ -182,9 +156,9 @@ const Sidebar = ({ openClass }) => {
                                         </li>
                                     </ul>
                                 </nav>
-                            </div>
+                            </div> */}
                             <div className="mobile-account">
-                                <h6 className="mb-10">Your Account</h6>
+                                {/* <h6 className="mb-10">Your Account</h6> */}
                                 <ul className="mobile-menu font-heading">
                                     <li>
                                         <Link href="/#" legacyBehavior><a>Profile</a></Link>
@@ -210,9 +184,9 @@ const Sidebar = ({ openClass }) => {
                                 </ul>
                             </div>
                             <div className="site-copyright color-gray-400">
-                                Copyright 2022 © Agon - Agency Template.<br />Designed
-                                by
-                                <Link href="http://alithemes.com" legacyBehavior><a>&nbsp; AliThemes</a></Link>
+                                Copyright 2022 © <br /> 
+                                Zillur Rahim Tax And Accounting.<br />
+                                Designed by Moody Rahman
                             </div>
                         </div>
                     </div>

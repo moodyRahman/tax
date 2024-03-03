@@ -8,10 +8,10 @@ function Index3() {
     const [modal, setModal] = useState(false);
     const [videoLoading, setVideoLoading] = useState(true);
     const openModal = () => {
-    setModal(!modal);
+        setModal(!modal);
     };
     const spinner = () => {
-    setVideoLoading(!videoLoading);
+        setVideoLoading(!videoLoading);
     };
     return (
         <>
@@ -20,12 +20,10 @@ function Index3() {
                     <div className="banner-hero banner-3">
                         <div className="container">
                             <div className="text-center"><span className="tag-1 bg-6 color-green-900">New York City</span>
-                                <h1 className="text-display-2 color-gray-900 mt-40">Zillur Rahim Tax and Accounting<br className="d-lg-block d-none" /></h1>
+                                <h1 className="text-display-2 color-gray-900 mt-40">Zillur Tax and Accounting<br className="d-lg-block d-none" /></h1>
                                 <div className="text-body-lead-large color-gray-500 mt-40">Serving the community since 2022</div>
                                 <div className="mt-50">
-                                    <Link href="/page-about-1" legacyBehavior><a className="btn btn-black icon-arrow-right-white mb-15">Start free trial
-                                    </a></Link>
-                                    <Link href="/page-about-2" legacyBehavior><a className="btn btn-default icon-arrow-right color-gray-900 ml-20 btn-mb mb-15">Learn more
+                                    <Link href="/page-about-1" legacyBehavior><a className="btn btn-black icon-arrow-right-white mb-15">Book a free consultation
                                     </a></Link>
                                 </div>
                             </div>
@@ -38,7 +36,7 @@ function Index3() {
                             <div className="col-lg-1" />
                             <div className="col-lg-10">
                                 <div className="box-image">
-                                        <a className="popup-youtube btn-play-video btn-play-middle" onClick={openModal}></a>
+                                    <a className="popup-youtube btn-play-video btn-play-middle" onClick={openModal}></a>
                                     <img className="img-responsive bdrd-16" src="assets/imgs/page/homepage3/img-banner-video.png" alt="Agon" /></div>
                             </div>
                             <div className="col-lg-1" />
@@ -130,7 +128,7 @@ function Index3() {
                                 <div className="row">
                                     <div className="col-lg-6 col-md-12 col-sm-12">
                                         <div className="card-grid-style-2 card-square hover-up mb-20">
-                                            <p className="text-body-text color-gray-600 text-comment">{ "No matter where you go, Its is the coolest, most happening thing around! Not able to tell you how happy I am with it. " }</p>
+                                            <p className="text-body-text color-gray-600 text-comment">{"No matter where you go, Its is the coolest, most happening thing around! Not able to tell you how happy I am with it. "}</p>
                                             <div className="box-img-user">
                                                 <div className="img-user img-user-round"><img src="/assets/imgs/page/homepage2/user-1.png" alt="Agon" /></div>
                                                 <h4 className="text-body-lead color-gray-900 mb-5">Jane Cooper</h4>
@@ -197,7 +195,7 @@ function Index3() {
                                 </div>
                             </div>
                             <div className="col-lg-7">
-                                <Accordion/>
+                                <Accordion />
                             </div>
                         </div>
                     </div>
@@ -303,16 +301,16 @@ function Index3() {
                                 <div className="col-lg-8">
                                     <div className="row">
                                         <div className="col-lg-6">
-                                            <div className="form-group"><input className="form-control"  placeholder="Enter your name" /></div>
+                                            <div className="form-group"><input className="form-control" placeholder="Enter your name" /></div>
                                         </div>
                                         <div className="col-lg-6">
-                                            <div className="form-group"><input className="form-control"  placeholder="Comapy (optioanl)" /></div>
+                                            <div className="form-group"><input className="form-control" placeholder="Comapy (optioanl)" /></div>
                                         </div>
                                         <div className="col-lg-6">
-                                            <div className="form-group"><input className="form-control"  placeholder="Your email" /></div>
+                                            <div className="form-group"><input className="form-control" placeholder="Your email" /></div>
                                         </div>
                                         <div className="col-lg-6">
-                                            <div className="form-group"><input className="form-control"  placeholder="Phone number" /></div>
+                                            <div className="form-group"><input className="form-control" placeholder="Phone number" /></div>
                                         </div>
                                         <div className="col-lg-12">
                                             <div className="form-group"><textarea className="form-control" placeholder="Tell us about yourself" /></div>
@@ -337,7 +335,7 @@ function Index3() {
                                             </a></Link>
 
                                             <div className="box-form-newsletter mt-30">
-                                                <form className="form-newsletter"><input className="input-newsletter"  placeholder="Enter you mail .." /><button className="btn btn-send" /></form>
+                                                <form className="form-newsletter"><input className="input-newsletter" placeholder="Enter you mail .." /><button className="btn btn-send" /></form>
                                             </div>
                                         </div>
                                         <div className="col-lg-7 col-md-5 mt-30 mt-lg-0 mt-md-30 mt-sm-30 position-relative text-end">
@@ -351,31 +349,31 @@ function Index3() {
                 </section>
 
                 {modal ? (
-                <section className="modal__bg" onClick={openModal}>
-                    <div className="modal__align">
-                    <div className="modal__content" modal={modal}>
-                        <div className="modal__video-align">
-                        {videoLoading ? (
-                            <div className="modal__spinner">
-                                <i className="fi-rr-refresh"></i>
+                    <section className="modal__bg" onClick={openModal}>
+                        <div className="modal__align">
+                            <div className="modal__content" modal={modal}>
+                                <div className="modal__video-align">
+                                    {videoLoading ? (
+                                        <div className="modal__spinner">
+                                            <i className="fi-rr-refresh"></i>
+                                        </div>
+                                    ) : null}
+                                    <iframe
+                                        className="modal__video-style"
+                                        onLoad={spinner}
+                                        loading="lazy"
+                                        width="800"
+                                        height="500"
+                                        src="https://www.youtube.com/embed/oRI37cOPBQQ"
+                                        title="YouTube video player"
+                                        frameBorder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen
+                                    ></iframe>
+                                </div>
                             </div>
-                        ) : null}
-                        <iframe
-                            className="modal__video-style"
-                            onLoad={spinner}
-                            loading="lazy"
-                            width="800"
-                            height="500"
-                            src="https://www.youtube.com/embed/oRI37cOPBQQ"
-                            title="YouTube video player"
-                            frameBorder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen
-                        ></iframe>
                         </div>
-                    </div>
-                    </div>
-                </section>
+                    </section>
                 ) : null}
 
             </Layout>
